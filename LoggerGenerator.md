@@ -9,7 +9,7 @@
 * isList：方法是否返回List（不支持其他集合类型）。
 * methodName：方法名。
 * isEmptyArgs：是否空参数。
-* argNames：变量名，以","分隔。
+* argNames：变量名数组。
 
 # How to use
 ## 对应测试用例
