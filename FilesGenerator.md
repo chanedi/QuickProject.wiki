@@ -11,6 +11,7 @@ chanedi.generator.FilesGeneratorTest#generate
 * javaPackageName = "com."。
 * javaPackagePath = "com/"。
 * typeMatchConfigPath = "classpath:/typeMatch"。
+
 ### 模板配置
 ## 模板可用变量
 模板接收的渲染数据都在chanedi.generator.model包中，可参考对应的对象结构
