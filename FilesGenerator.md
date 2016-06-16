@@ -1,5 +1,5 @@
 # What is it?
-根据sql生成完整项目代码。
+使用antlr解析sql的建表语句，解析出bean的名称、字段（包括名称、类型、注释）。根据配置的freemarker模板（tmplPath下所有模板文件）生成项目代码。
 # How to use
 ## 对应测试用例
 chanedi.generator.FilesGeneratorTest#generate
@@ -11,3 +11,6 @@ chanedi.generator.FilesGeneratorTest#generate
 * javaPackageName = "com.";
 * javaPackagePath = "com/";
 * typeMatchConfigPath = "classpath:/typeMatch";
+### 模板配置
+## 模板可用变量
+模板接收的渲染数据都在chanedi.generator.model包中，可参考对应的对象结构
