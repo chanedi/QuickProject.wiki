@@ -14,4 +14,5 @@
 # How to use
 ## 对应测试用例
 chanedi.generator.LoggerGeneratorTest#generateLogger
+
 把想生成日志的文件名扔进去就可以了。
