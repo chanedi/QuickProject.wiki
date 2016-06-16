@@ -1,3 +1,9 @@
 ## 重要注意事项
 项目基于lombok，请安装lombok插件，否则会报编译错误！见necessity/lombok plugin。
 # 目录
+* [QuickProject-Core](https://github.com/chanedi/QuickProject/wiki/QuickProject-Core) 
+* [QuickProject-Generator](https://github.com/chanedi/QuickProject/wiki/QuickProject-Generator)
+ * [FilesGenerator](https://github.com/chanedi/QuickProject/wiki/FilesGenerator) 
+ * [LoggerGenerator](https://github.com/chanedi/QuickProject/wiki/LoggerGenerator)
+ * [Setter](https://github.com/chanedi/QuickProject/wiki/Setter)
+ * [DAO的get方法](https://github.com/chanedi/QuickProject/wiki/DAO%E7%9A%84get%E6%96%B9%E6%B3%95)
