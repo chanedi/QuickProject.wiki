@@ -14,6 +14,7 @@ chanedi.generator.FilesGeneratorTest#generate
 * beanNameRegex：表名命名法则（正则表达式），java类名请用"(\\w+)"表示。如："^T_(\w+)$"则表名为T_USER_INFO，java类名为UserInfo。默认为"(\\w+)$"（表名即类名，没有前缀）。
 * ignoreExists：为true则已存在的文件不重新生成。默认为true。
 * dbDialectType：数据库方言，默认为ORACLE。
+
 ### 模板配置
 // todo
 ### 类型匹配规则
