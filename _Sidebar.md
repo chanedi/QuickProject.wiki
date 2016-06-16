@@ -1,5 +1,5 @@
 * [QuickProject-Core](https://github.com/chanedi/QuickProject/wiki/QuickProject-Core) 
 * [QuickProject-Generator](https://github.com/chanedi/QuickProject/wiki/QuickProject-Generator)
  * [FilesGenerator](https://github.com/chanedi/QuickProject/wiki/FilesGenerator) 
- * [ace](http://ace.ajax.org/)
+ * [LoggerGenerator](https://github.com/chanedi/QuickProject/wiki/LoggerGenerator)
  * [jquery](http://jquery.com)
