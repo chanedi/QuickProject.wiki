@@ -7,11 +7,14 @@ chanedi.generator.FilesGeneratorTest#generate
 ### GlobalConfig
 * outProjectPath：生成文件目标文件夹，默认"D:/gen"。
 * inputSqlPath：输入的sql所在文件夹，默认"classpath:/sql"。
-* tmplPath：输入的文件模板所在文件夹，"classpath:/tmpl/file"。
-* javaPackageName = "com."。
-* javaPackagePath = "com/"。
-* typeMatchConfigPath = "classpath:/typeMatch"。
+* tmplPath：输入的文件模板所在文件夹，默认"classpath:/tmpl/file"。
+* javaPackageName：将会传递给chanedi.generator.model中的Config对象，默认"com."。
+* javaPackagePath：将会传递给chanedi.generator.model中的Config对象，默认"com/"。
+* typeMatchConfigPath：类型匹配的所有配置所在的文件夹，默认"classpath:/typeMatch"。
 
 ### 模板配置
+// todo
+### 类型匹配规则
 ## 模板可用变量
-模板接收的渲染数据都在chanedi.generator.model包中，可参考对应的对象结构
+模板接收的渲染数据都在chanedi.generator.model包中，可参考对应的对象结构。
+// todo
