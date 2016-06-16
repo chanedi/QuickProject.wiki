@@ -4,6 +4,7 @@
 * tmpl/log/methodIn.ftl：方法入口日志
 * tmpl/log/methodOut.ftl：方法出口日志
 * tmpl/log/daoResult.ftl：DAO返回值日志
+
 ## 模板可用变量
 * isList
 * methodName
