@@ -10,7 +10,9 @@ chanedi.generator.CodeGeneratorTest#generateSetter
 
 ## bean字段的描述文件
 自带测试用例对应文件为setterSource。
+
 直接复制TestDTO.java中字段部分到此文件中即可。
+
 自动忽略不带“;”的行。
 ## 示例代码
 ### generateSetter
