@@ -10,4 +10,7 @@ chanedi.generator.CodeGeneratorTest#generateSetter
 
 ## 示例代码
 ### generateSetter
+```java
+CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/setterSource").getFile(), "XXXDTO");
+```
 > CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/setterSource").getFile(), "XXXDTO");
