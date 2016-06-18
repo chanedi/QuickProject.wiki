@@ -11,10 +11,16 @@ chanedi.generator.CodeGeneratorTest#generateSetter
 ## 示例代码
 ### generateSetter
 ```java
-CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/setterSource").getFile(), "XXXDTO");
+CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/setterSource").getFile(), "TestDTO");
 ```
 ### setterSource文件(bean字段的描述文件)
-```java
+```txt
     private String userName;
     private String remark; //test
+```
+### 运行结果（console）
+```java
+TestDTO testDTO = new TestDTO();
+testDTO.setUserName(userName);
+testDTO.setRemark(remark);
 ```
