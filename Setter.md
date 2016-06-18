@@ -1,3 +1,5 @@
+
+***
 # What is it?
 根据bean的SimpleName和字段生成创建实例及setter代码。
 # How to use
@@ -14,3 +16,4 @@ chanedi.generator.CodeGeneratorTest#generateSetter
 CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/setterSource").getFile(), "XXXDTO");
 ```
 > CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/setterSource").getFile(), "XXXDTO");
+***
