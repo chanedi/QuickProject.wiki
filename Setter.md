@@ -8,6 +8,8 @@ chanedi.generator.CodeGeneratorTest#generateSetter
 * bean字段的描述文件路径
 * bean的SimpleName
 
+## bean字段的描述文件
+自带测试用例对应文件为setterSource。直接复制TestDTO.java中字段部分到此文件中即可。自动忽略不带“;”的行。
 ## 示例代码
 ### generateSetter
 ```java
@@ -18,7 +20,6 @@ CodeGenerator.generateSetter(resourceLoader.getResource("classpath:/source/sette
     private String userName;
     private String remark; //test
 ```
-直接复制TestDTO.java中字段部分即可。自动忽略不带“;”的行。
 ### 运行结果（console）
 ```java
 TestDTO testDTO = new TestDTO();
