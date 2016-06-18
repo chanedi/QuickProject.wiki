@@ -6,4 +6,5 @@ chanedi.generator.CodeGeneratorTest#generateSetter
 输入参数：
 * bean字段的描述文件路径
 * bean的SimpleName
-## 示例：
+
+## 示例代码
